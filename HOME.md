@@ -55,8 +55,8 @@ To download and install `PAML` software, please follow the next links in the wik
       * [Suzuki and Gojobori’s (1999) method for detecting sites under positive selection](Substitution-models#suzuki-and-gojoboris-1999-method-for-detecting-sites-under-positive-selection)
     * [Branch-site models](Substitution-models#branch-site-models)
     * [Clade models](Substitution-models#clade-models)
-    * [Mutation-selection models](Substitution-models.#mutation-selection-model)
-  * [Amino acid substitution models](Substitution-models.#amino-acid-substitution-models)
+    * [Mutation-selection models](Substitution-models#mutation-selection-model)
+  * [Amino acid substitution models](Substitution-models#amino-acid-substitution-models)
 * **`PAML` programs**
   * [BASEML](BASEML)
   * [BASEMLG](BASEMLG)
