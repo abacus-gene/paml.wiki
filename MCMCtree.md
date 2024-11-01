@@ -14,13 +14,13 @@ We are still working on a more interactive tutorial to navigate the settings and
 * **Bayesian Molecular Clock Dating Using Genome-Scale Datasets**<br>
   [dos Reis M and Yang, Z (2019). Bayesian Molecular Clock Dating Using Genome-Scale Datasets. *In*: Anisimova, M. (eds) Evolutionary Genomics. Methods in Molecular Biology, vol 1910. Humana, New York, NY](https://link.springer.com/protocol/10.1007/978-1-4939-9074-0_10). 
 
-> [!NOTE]
+> [!IMPORTANT]
 > Remember to [access this chapter and the code used throughout the protocol on the `divtime` GitHub repository maintained by Mario dos Reis](https://github.com/mariodosreis/divtime).
 
 * **Dating Microbial Evolution with MCMCtree**<br>
   [dos Reis M (2022) Dating Microbial Evolution with MCMCtree. *In*: Haiwei Luo (ed.) Environmental Microbial Evolution: Methods and Protocols. Methods in Molecular Biology, vol 2569. Humana, New York, NY](https://link.springer.com/protocol/10.1007/978-1-0716-2691-7_1).<br>
 
-> [!NOTE]
+> [!IMPORTANT]
 > Remember You can [access the code used throughout the protocol on the `microdiv` GitHub repository maintained by Mario dos Reis](https://github.com/dosreislab/microdiv).
 
 ----
@@ -40,7 +40,7 @@ For examples on how to use such an approximation with phylogenomic datasets, use
 * **Using phylogenomic data to explore the effects of relaxed clocks and calibration strategies on divergence time estimation: Primates as a test case**<br>
   [dos Reis M, et al. (2018). Using phylogenomic data to explore the effects of relaxed clocks and calibration strategies on divergence time estimation: Primates as a test case. *Syst. Biol.* 67, 594–615](http://abacus.gene.ucl.ac.uk/ziheng/pdf/2018dosReis.Primates.pdf).
 
-> [!NOTE]
+> [!IMPORTANT]
 > Remember to cite the [`mcmc3r` R package](https://github.com/dosreislab/mcmc3r) if you use it ([see tutorial via this link](https://dosreislab.github.io/2017/10/24/marginal-likelihood-mcmc3r.html)).
 
 ----
@@ -56,7 +56,7 @@ The paper cited above introduced Bayesian model selection in `PAML`. Both the th
 * **Bayesian estimation of species divergence times using correlated quantitative characters**<br>
   [Álvarez-Carretero S, et al. (2019). Bayesian estimation of species divergence times using correlated quantitative characters. *Syst. Biol.* 68, 967–986](http://abacus.gene.ucl.ac.uk/ziheng/pdf/2019Alvarez-CarreteroSB.pdf).
 
-> [!NOTE]
+> [!IMPORTANT]
 > Remember to cite the [`mcmc3r` R package](https://github.com/dosreislab/mcmc3r) if you use it ([see tutorial](https://github.com/dosreislab/mcmc3r/blob/master/vignettes/Reproduce_Carnivora_analysis.Rmd)).
 
 ----
@@ -72,7 +72,7 @@ The dating program `MCMCtree` can also be used to infer species divergence times
 * **A species-level timeline of mammal evolution integrating phylogenomic data**<br>
   [Álvarez-Carretero S, et al. (2022) A species-level timeline of mammal evolution integrating phylogenomic data. *Nature* 602, 263–267](https://rdcu.be/cDHW7).
 
-> [!NOTE]
+> [!IMPORTANT]
 > Remember to follow the guidelines in [the step-by-step tutorial in the `mammals_dating` GitHub repository maintained by Sandra Álvarez-Carretero to reproduce the analyses detailed in the paper](https://github.com/sabifo4/mammals_dating).
 
 ----
@@ -90,7 +90,7 @@ This Bayesian sequential approach was used by [Álvarez-Carretero et al. (2022)]
 * **The nature of the Last Universal Common Ancestor and its impact on the early Earth system**<br>
   [Moody et al. (2024) The nature of the last universal common ancestor and its impact on the early Earth system. *Nat Ecol Evol* 8, 1654-1666](https://www.nature.com/articles/s41559-024-02461-1).<br>
 
-> [!NOTE]
+> [!IMPORTANT]
 > Remember to follow the step-by-step tutorial available [in the `LUCA-divtimes` GitHub repository maintained by Sandra Álvarez-Carretero to reproduce the analyses detailed in the paper](https://github.com/sabifo4/LUCA-divtimes).
 
   If you use or adapt the `LUCA-divtimes` protocol (including the in-house scripts) for your analyses, please also cite the following:<br>
