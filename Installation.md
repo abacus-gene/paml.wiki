@@ -89,9 +89,9 @@ Now, you can either export the path to this `bin` directory or include the execu
       bin/codeml
       bin/evolver
       ```
-          
-  > **[[ NOTE ]]**<br>
-  > If you want to clone the repository from the terminal, make sure that you use `git checkout` to change branches!
+
+> [!NOTE]
+>If you want to clone the repository from the terminal, make sure that you use `git checkout` to change branches!
 
 * **Mac OSX prior to M1/M2/M3 chips**: if you have an older macOS prior to M1/M2/M3 chips, you should not experience segmentation fault issues when running [either the pre-compiled binaries from the latest release or your own compiled binaries using the corresponding source code](https://github.com/abacus-gene/paml/releases/tag/4.10.7). Nevertheless, if you have any problems, please follow the instructions given above for Mac OS X with M1/M2/M3 (i.e., compile the source code from the `dev` branch).
 
