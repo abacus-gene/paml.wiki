@@ -62,7 +62,7 @@ Now, you can either export the path to this `bin` directory or include the execu
 
 ## `PAML` for Mac OS X
 
-* **Mac OS X with M1/M2/M3 chips**: if you have one of the new macOS, you may be experiencing some issues (e.g., segmentation fault, trace trap) when running [either the pre-compiled binaries from the latest release or your own compiled binaries using the corresponding source code](https://github.com/abacus-gene/paml/releases/tag/4.10.7). Linux/Windows binaries seem to automatically initialize to 0 some values that are related to memory access. Nevertheless, arm64-based devices seem to initialize those values differently (or they are stricter) as they have risc processors. This issue is related to the use of `strcpy(t,s);`, which copies source string `s` to target string `t`, when `s` and `t` are the same string at the same address. The source code in the `dev` branch has been fixed to account for this issue, but not yet been merged as of 2024/08/23. If you have one of the latest macOS and experience this issue, please do the following:
+* **Mac OS X with M1/M2/M3 chips**: if you have one of the new macOS, you may be experiencing some issues (e.g., segmentation fault, trace trap) when running [either the pre-compiled binaries from the latest release or your own compiled binaries using the corresponding source code](https://github.com/abacus-gene/paml/releases/tag/4.10.7). Linux/Windows binaries seem to automatically initialise to 0 some values that are related to memory access. Nevertheless, arm64-based devices seem to initialise those values differently (or they are stricter) as they have risc processors. This issue is related to the use of `strcpy(t,s);`, which copies source string `s` to target string `t`, when `s` and `t` are the same string at the same address. The source code in the `dev` branch has been fixed to account for this issue, but not yet been merged as of 2024/08/23. If you have one of the latest macOS and experience this issue, please do the following:
 
   1. Go to the [`dev` branch in the PAML GitHub repository](https://github.com/abacus-gene/paml/tree/dev).
   2. Then, please press the green button `<> Code`, which will download the source code in the `dev` branch. At the end of the download, you should see a zip file called `paml-dev.zip` saved in the directory you specified.
@@ -90,7 +90,7 @@ Now, you can either export the path to this `bin` directory or include the execu
       bin/evolver
       ```
           
-    > [!NOTE]
+    > **[[ NOTE ]]**<br>
     > If you want to clone the repository from the terminal, make sure that you use `git checkout` to change branches!
 
 * **Mac OSX prior to M1/M2/M3 chips**: if you have an older macOS prior to M1/M2/M3 chips, you should not experience segmentation fault issues when running [either the pre-compiled binaries from the latest release or your own compiled binaries using the corresponding source code](https://github.com/abacus-gene/paml/releases/tag/4.10.7). Nevertheless, if you have any problems, please follow the instructions given above for Mac OS X with M1/M2/M3 (i.e., compile the source code from the `dev` branch).
@@ -229,11 +229,14 @@ C:\Programs\paml4.9j\bin\codeml
 
 Some `codeml` analyses use amino acid distance (e.g., `grantham.dat` file in the `dat` directory of the `PAML` software) or substitution rate matrices (e.g., `wag.dat` file in the `dat` directory of the `PAML` software). You will then need to copy the necessary file to your current folder or specify its correct path in the control file to run the program. If the path is not correct or not found, the program will ask you to input the full path to that file until found.
 
-## Graphical user interface: PAML-X
+## Graphical user interface: `PAML-X`
 
-A graphical user interface called `PAML-X` has been written by Bo Xu of Institute of Zoology, Chinese Academy of Sciences in Beijing. This GUI is written in Qt and should run on Windows, Mac OS X, and Linux, although the versions for Mac OS X and Linux may not be well tested.
+A graphical user interface called `PAML-X` was written by Bo Xu of Institute of Zoology, Chinese Academy of Sciences in Beijing. This GUI was written in Qt and should run on Windows, Mac OS X, and Linux, although the versions for Mac OS X and Linux may not be well tested.
 
-Download and install `PAML` (see above) and also `PAML-X` (links below). If you want to use **pamlX1.3.1**, you will need to use `PAML` V4.9 or later. When you run `PAML-X` for the first time, you need to specify the `PAML` folder name.
+> [!WARNING]
+> **Please note that `PAML-X` is no longer maintained, so please use it at your own risk!**
+
+If, despite the warning above, you still want to try `PAML-X`, please download and install `PAML` (see above) and also `PAML-X` (links below). When using **pamlX1.3.1** (GUI), you will need to use `PAML` V4.9 or later. When you run `PAML-X` for the first time, you need to specify the `PAML` folder name.
 
 * [Source code for `PAML-X`](http://abacus.gene.ucl.ac.uk/software/pamlX1.3.1-src.tgz).
 * [Windows executable for `PAML-X`](http://abacus.gene.ucl.ac.uk/software/pamlX1.3.1-win32.tgz).
@@ -242,19 +245,13 @@ Download and install `PAML` (see above) and also `PAML-X` (links below). If you 
 > [!NOTE]
 > While the Windows executable seems to work fine for Windows users, some Linux/UNIX users may experience issues when compiling the GUI due to incompatibilities with the Qt package. If you are one of these users, you may want to try the following:
 
-* Remove other Qt packages if you had installed them as it may cause issues to have different versions. You can do this via Synaptic or by typing:
-
-    ```sh
-    sudo apt-get --purge remove qt*
-    ```
-
-* Then, install Qt4:
+* In the latest Linux versions, you should be able to have different versions of Qt packages. `PAML-X` requires Qt4, and so please install this version either via Synaptic or by typing the following command:
 
     ```sh
     sudo apt-get install qt4-default
     ```
 
-* After that, you may want to move to the PAML-X folder with the source code and type:
+* After that, you may want to move to the `PAML-X` folder with the source code and type:
 
     ```sh
     qmake pamlX.pro

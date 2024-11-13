@@ -57,7 +57,7 @@ This program generates a naïve menu such as the one shown below:
     =========!! Check screen output carefully !! =====
     ```
 
-    > [!IMPORTANT]
+    > **[[ IMPORTANT ]]**<br>
     > Please note that we only show an example to simulate alignments with nucleotide data, check the [`examples` folder](https://github.com/abacus-gene/paml/blob/master/examples/) and explore the other control files to simulate codon and amino acid data as aforementioned.
 
     The program generates multiple data sets in one file in either `PAML` (i.e., either simulation nucleotide sequences if the option is `0` or simulate site patterns if option `1`) or PAUP\* (i.e., variables `2` for PAUP format or  `3` for PAUP JC69 format) format. If you choose the PAUP\* format, the program will look for files with the following names: `paupstart` (which the program copies to the start of the data file), `paupblock` (which the program copies to the end of each simulated data set), and `paupend` (which the program incorporates at the end of the file). This makes it possible to use PAUP\* to analyse all data sets in one run.

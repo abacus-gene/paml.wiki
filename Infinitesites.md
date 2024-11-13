@@ -10,7 +10,7 @@ This `PAML` program generates the limiting posterior distribution when the numbe
 FixedDsClock1.txt, while for clock = 2 or 3, the file is called FixedDsClock23.txt. There is an example in the examples/DatingSoftBound/ folder, and the mcmctree tutorial explains how to run
 this program.
 
-With `clock=1`, the file `FixedDsClock1.txt` should have the following format:
+With `clock = 1`, the file `FixedDsClock1.txt` should have the following format:
 
 ```text
 9
