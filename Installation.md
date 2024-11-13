@@ -161,7 +161,10 @@ We have decided to keep this section in case users need to follow the installati
 > [!IMPORTANT]
 > Please note that you should always download the latest `PAML` version from the [`PAML` GitHub repository](https://github.com/abacus-gene/paml). The notes below are for an earlier version, `PAML` v4.8a.
 
-A compiled version for Mac OS X of an older version of `PAML` can be downloaded from the following link: [`PAML` v4.8a](http://abacus.gene.ucl.ac.uk/software/paml4.8a.macosx.tgz)
+A compiled version for Mac OS X of an older version of `PAML` can be downloaded from the following link: [`PAML` v4.8a](http://abacus.gene.ucl.ac.uk/software/paml4.8a.macosx.tgz). If you have the latest latest versions of Mac OS X, please follow the instructions above to install `PAML` v4.8a -- please note that it may not work due to software incompatibilities.
+
+> [!WARNING]
+> Please use the instructions below **only** if you are trying to install an **older version of PAML on older versions of Mac OS X**. Please note that we always recommend to use the latest stable version of `PAML`; these instructions are kept here for the record.
 
 If you have a G5 or if you would like to **compile the programs in the `PAML` software yourself**, please follow the notes below.
 
@@ -204,7 +207,10 @@ You may want to `mv` the executables into the `bin/` folder on your accounts rat
 > [!IMPORTANT]
 > Please note that you should always download the latest `PAML` version from the [`PAML` GitHub repository](https://github.com/abacus-gene/paml). The notes below are for an earlier version, `PAML` v4.9j. If you would like to use the latest stable version on Windows, you can either [download the pre-compiled binaries or the source code from the latest `PAML` release](https://github.com/abacus-gene/paml). If you want to install `PAML` from source code, please follow the details given above.
 
-To download the executable files for an earlier version of PAML, `PAML` v4.9j, please [download the compressed file following this link](http://abacus.gene.ucl.ac.uk/software/paml4.9j.tgz). Then, follow the next steps:
+To download the executable files for an earlier version of PAML, `PAML` v4.9j, please [download the compressed file following this link](http://abacus.gene.ucl.ac.uk/software/paml4.9j.tgz). If you have the latest latest Linux distros or Windows 10 or later, please follow the instructions above for each corresponding operating system to install `PAML` v4.9j -- please note that it may not work due to software incompatibilities.
+
+> [!WARNING]
+> Please use the instructions below **only** if you are trying to install an **older version of PAML on Windows 9x/NT/2000/XP/Vista 7**. Please note that we always recommend to use the latest stable version of `PAML`; these instructions are kept here for the record.
 
 1. Download and save the archive `paml4.9j.tgz` on your local disk. Make sure the extension of the file (`tgz`) did not change with the download.
 2. Unpack the archive into a folder (e.g., with Winzip or 7-zip). Remember the name of the folder.
