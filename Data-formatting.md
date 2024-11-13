@@ -211,7 +211,7 @@ The following is a possible tree structure file for a data set of four species (
 ```
 
 > [!NOTE]
-> remember that anything written after `//` is ignored by the software.
+> Remember that anything written after `//` is ignored by the software.
 
 The first tree is a star tree, while the next four trees are the same. If the tree has branch lengths, `BASEML` and `CODEML` allow you to use the branch lengths in the tree as starting values for maximum likelihood iteration. Please note that, while branch lengths are allowed, they should not be used when fixing the tree topology for divergence times estimation (`MCMCtree`), tests of positive selection (`CODEML`), or in other analyses where the there is no need for branch lengths to be used.
 

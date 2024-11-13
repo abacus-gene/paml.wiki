@@ -176,9 +176,9 @@ parameters including branch lengths simultaneously. The later algorithm implemen
   * `7`: euplotid mt.
   * `8`: alternative yeast nu.
   * `9`: ascidian mt.
-  * `10`: blepharisma nu.
+  * `10`: blepharisma nu.<br>
 
-  > **[[ NOTE ]]**<br>
+  > <br>**[[ NOTE ]]**<br>
   > These codes correspond to `transl_table` 1 to 11 of GENEBANK.
 
 * `fix_blength`: this variable tells the program **what to do if the tree has branch lengths**. When setting `fix_blength = 0` (i.e., "ignore"), branch lengths in the input tree file (if they have been incorporated by the user) will be **ignored** and **initial branch lengths are generated using pairwise distances and random numbers**. If `fix_blength = –1` (i.e., "random"), then **random initial branch lengths will be used**. This option generates very **poor branch lengths** and might be **useful if there are multiple local optima on the likelihood surface**. When specifying, `fix_blength = 1` (i.e., "initial2), **branch lengths in the tree file will be used as initial values for ML iteration**. Please try to avoid incorporating in your input tree file branch lengths from a parsimony analysis, as those are numbers of changes for the entire sequence (rather than per site) and are **very poor initial values**. When setting `fix_blength = 2` (i.e., "fixed"), **branch lengths will be fixed at those values given in the tree file and not estimated by ML**. In this case, you should make sure that the **branch lengths are sensible**; for example, if two sequences in the data file are different, but the branch lengths connecting the two sequences in the tree are all zero, **the input sequence and the input tree will be in conflict and the program will abort**. Lastly, when specifying `fix_blength = 3` (i.e., "proportional"), **branch lengths will be proportional to those given in the tree file**, and the proportionality factor is estimated by **ML**.
