@@ -599,14 +599,14 @@ In this section, “fossil” means any kind of **external calibration data**, i
 <td><b>SN</b><br><i>(skew normal)</i></td>
 <td>3</td>
 <td><code>'SN(location, scale, shape)'</code></td>
-<td>See Eq. XX and plots below.</td>
+<td>See Eqs. 5-8 and corresponding plots below.</td>
 </tr>
 <!-- SIXTH ROW -->
 <tr>
 <td><b>ST</b><br><i>(skew-t)</i></td>
 <td>4</td>
 <td><code>'SN(location, scale, shape, df)'</code></td>
-<td>See Eq. XX and plots below.</td>
+<td>See Eqs. 9-13 and corresponding plots below.</td>
 </tr>
 <!-- SIXTH ROW -->
 <tr>
@@ -623,9 +623,9 @@ In this section, “fossil” means any kind of **external calibration data**, i
 Below, you can find a summary explaining the different types of calibration densities implemented in `MCMCtree`:
 
 * **Lower bound** (minimum age): this calibration density is specified as `'>tL'`, `'L(tL,p)'`, `'L(tL,p,c)'`. or `'L(tL, p, c, pL)'`. E.g., `'L(0.06)'` means that the node age is at least 6MY, assuming that one time unit is 100 million years.<br>
-Since PAML version 4.2, the implementation of the minimum bound has changed. Instead of the improper soft flat density of Figure 2a in [Yang and Rannala (2006)](https://academic.oup.com/mbe/article/23/1/212/1193630), a **heavy-tailed density based on a truncated Cauchy distribution is now used** ([Inoue et al. 2010](https://academic.oup.com/sysbio/article-abstract/59/1/74/1725802?redirectedFrom=fulltext)). The Cauchy distribution with location parameter $t_{L}(1 + p)$ and scale parameter $ct_{L}$ is truncated at $t_{L}$, and then made soft by adding $\alpha_{L} = 2.5%$ of density mass left of $t_{L}$. The resulting distribution has mode at $t_{L}(1 + p)$. The $\alpha_{L} = 2.5%$ limit is at $t_{L} and the 97.5% limit is at<br><br>
-$t_{97.5\%}=t_{L}[1+p+c\times cot(\frac{\pi A\alpha_{R}}{1-\alpha_{L}})]$,<br><br>
-where $\alpha_{R}=1-0.975$ and $A=\frac{1}{2}+\frac{1}{\pi}tan^{-1}(\frac{p}{c})$. This is slightly more general than the formula in the paragraph below equation (26) in [Inoue et al. (2010)](https://academic.oup.com/sysbio/article-abstract/59/1/74/1725802?redirectedFrom=fulltext), in that $\alpha_{L}$ and $\alpha_{R}$ are arbitrary: to get the 99% limit when $t_{L}$ is a hard minimum bound, use $\alpha_{L} = 0$ and $\alpha_{R} = 0.01$ so that $t_{99\%}=t_{L}[1+p+c\times cot(0.01\pi A)]$.<br><br>
+Since PAML version 4.2, the implementation of the minimum bound has changed. Instead of the improper soft flat density of Figure 2a in [Yang and Rannala (2006)](https://academic.oup.com/mbe/article/23/1/212/1193630), a **heavy-tailed density based on a truncated Cauchy distribution is now used** ([Inoue et al. 2010](https://academic.oup.com/sysbio/article-abstract/59/1/74/1725802?redirectedFrom=fulltext)). The Cauchy distribution with location parameter $t_{L}(1 + p)$ and scale parameter $ct_{L}$ is truncated at $t_{L}$, and then made soft by adding $\alpha_{L} = 2.5%$ of density mass left of $t_{L}$. The resulting distribution has mode at $t_{L}(1 + p)$. The $\alpha_{L} = 2.5%$ limit is at $t_{L}$ and the 97.5% limit is at<br><br>
+$t_{97.5\\%}=t_{L}[1+p+c\times cot(\frac{\pi A\alpha_{R}}{1-\alpha_{L}})]$,<br><br>
+where $\alpha_{R}=1-0.975$ and $A=\frac{1}{2}+\frac{1}{\pi}tan^{-1}(\frac{p}{c})$. This is slightly more general than the formula in the paragraph below equation (26) in [Inoue et al. (2010)](https://academic.oup.com/sysbio/article-abstract/59/1/74/1725802?redirectedFrom=fulltext), in that $\alpha_{L}$ and $\alpha_{R}$ are arbitrary: to get the 99% limit when $t_{L}$ is a hard minimum bound, use $\alpha_{L} = 0$ and $\alpha_{R} = 0.01$ so that $t_{99\\%}=t_{L}[1+p+c\times cot(0.01\pi A)]$.<br><br>
 **If the minimum bound $t_{L}$ is based on good fossil data, the true time of divergence may be close to the minimum bound, so that a small $p$ and small $c$ should be used**. **It is noted that $c$ has a greater impact than $p$ on posterior time estimation**. The program uses the **default** values **$p = 0.1$** and **$c = 1$**, unless users set different parameter values using the notation described above. Please note that you should use different values of $p$ and $c$ for each minimum bound based on a careful assessment of the fossil evidence on which the bound is based.<br><br>
 Below, you can find the R code to generate two different plots in which parameter values $p$ and $c$ are changed. The minimum bound is fixed at $t_{L} = 1$, but one time unit can mean anything like 100MY or 1000MY. For each value of $p$ ($0.1$ and $0.5$), the four curves correspond to $c = {0.2, 0.5, 1, 2}$ (from top to bottom near the peak). The 2.5% limit is at 1, while the 97.5% limits for those values of $c$ are $4.93$, $12.12$, $24.43$, $49.20$, respectively, when $p = 0.1. When $p = 0.5$, then these values are $4.32$, $9.77$, $20.65$, $44.43$ (please note that those values were incorrectly calculated in [Inoue et al. (2010)](https://academic.oup.com/sysbio/article-abstract/59/1/74/1725802?redirectedFrom=fulltext)).
 
@@ -726,7 +726,7 @@ Below, you can find the R code to generate two different plots in which paramete
   <img width="325" height="300" src="figs/sn_densities.jpg">
   </p>
   
-* **Skew-*t* distribution** (ST($\xi, \omega, \alpha, \ni$); [Azzalini and Genton 2008](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1751-5823.2007.00016.x)): the density of the skew-*t* distribution has an additional parameter to the SN distribution: the degree of freedom $\nu$. The density is the following:<br><br>
+* **Skew-*t* distribution** (ST($\xi, \omega, \alpha, \nu$); [Azzalini and Genton 2008](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1751-5823.2007.00016.x)): the density of the skew-*t* distribution has an additional parameter to the SN distribution: the degree of freedom $\nu$. The density is the following:<br><br>
 
   $f_{ST}(x;\xi,\omega,\alpha,\nu)=\frac{2}{\omega}t(z;\nu)T(\alpha z\sqrt{(\nu+1)/(\nu+z^{2})};\nu+1)$
   > Eq. (9)
@@ -785,7 +785,7 @@ Below, you can find the R code to generate two different plots in which paramete
 > * When the shape parameter $\alpha = 0$, the distributions become the standard (symmetrical) normal and *t* distributions.
 > * Changing $\alpha$ to $-\alpha$ flips the density at $x = \xi$ (the location parameter). Fossil calibrations should have long right tails, which means $\alpha > 0$.
 > A larger $|(\alpha)|$ means more skewed distributions. When $|\alpha| = \infty$, the distribution is called folded normal or folded *t* distribution. In other words, the normal or *t* distribution truncated at $\xi$ from the left ($\alpha = \infty$) or from the right ($\alpha = -\infty$).
-> When the degree of freedom $\nu = \infty$, the *t* or skew-*t* distribbution becomes the normal or skew normal distribution. The smaller $\nu$ is, the heavier the tails are. A small $\nu (e.g., values between 1 and 4) with a large shape parameter $\alpha$ in the skew-*t* distribution represents virtually hard minimum bound and very uncertain maximum bound. When $\nu = 1$, the *t* distribution is known as the Cauchy distribution, which does not have mean or variance.
+> When the degree of freedom $\nu = \infty$, the *t* or skew-*t* distribbution becomes the normal or skew normal distribution. The smaller $\nu$ is, the heavier the tails are. A small $\nu$ (e.g., values between 1 and 4) with a large shape parameter $\alpha$ in the skew-*t* distribution represents virtually hard minimum bound and very uncertain maximum bound. When $\nu = 1$, the *t* distribution is known as the Cauchy distribution, which does not have mean or variance.
 > Both skew normal and skew-*t* distributions go from $-\infty$ to $\infty$. In `MCMCtree`, negative values are automatically truncated, so only the positive part is used. If feasible, please try to construct the distribution so that the probability for negative values is small (e.g., $<0.1%$).
 > Please plots ST and SN densities using the template R code given above or [Azzalini's website](http://azzalini.stat.unipd.it/SN/) to check that the shape of your ST or SN distributions represent your knowledge of the fossil record and look sensible. In addition, if you are to fit ST or SN distributions to a sample of divergence times, [you may want to read Sandra Álvarez-Carretero's guidelines to fit SN/ST distributions](https://github.com/sabifo4/mammals_dating/tree/main/01_SeqBayes_S1/03_Fit_ST_to_posteriors) -- you will find links to R scripts that you can adapt to analyse your own datasets.<br><br>
 
@@ -940,7 +940,7 @@ The output file `out.BV` from `usedata = 3` should then be renamed to `in.BV`. T
 > [!IMPORTANT]
 > If you are analysing large phylogenomic datasets and/or you have many alignment blocks in your input sequence file, using `usedata = 3` as currently implemented may take a bit longer than you expect: `CODEML` (if amino acid data) or `BASEML` (if nucleotide data) will be called by `MCMCtree` to estimate the branch lengths, the gradient, and the Hessian for each locus (alignment block), one after the other. If you are using a HPC with wall time restrictions and you have many alignment blocks in your input sequence file, the jobs may get killed before all loci have been parsed! If that is your case, we suggest you follow the guidelines below, which show you how you can invoke `BASEML` or `CODEML` as aforementioned to speed the estimation of branch lengths, gradient, and Hessian for many loci:
 >
-> * Run `MCMCtree` with `usedata = 3` until the three important temporary files are created (i.e., `tmp#.ctl`, `tmp#.trees`, and `tmp#.txt`), then stop the run by pressing `ctrl+C` in the terminal. You should press `ctrl+C` as soon as you see the following screen output:
+> a) Run `MCMCtree` with `usedata = 3` until the three important temporary files are created (i.e., `tmp#.ctl`, `tmp#.trees`, and `tmp#.txt`), then stop the run by pressing `ctrl+C` in the terminal. You should press `ctrl+C` as soon as you see the following screen output:
 >
 >   ```text
 >   *** Locus 1 ***
@@ -961,9 +961,9 @@ The output file `out.BV` from `usedata = 3` should then be renamed to `in.BV`. T
 >   5000000 bytes for space
 >  ```
 >
-> * Once the temporary files are created (one per locus), variable `method` needs to be set to `method = 1`. The iteration algorithm enabled when selecting `method = 1` is much more efficient with large datasets than the algorithm enabled when setting `method = 0`, and thus it is expected to finish quicker ([more details in the section below]).
-> * Once the control files are edited, you can submit a job array to a HPC to simultaneously run `CODEML` (if amino acid data) or `BASEML` (if nucleotide data) for each loci so that the branch lengths, gradient, and  Hessian are estimated simultaneously for each loci, thus saving much more time.
-> * As aforementioned, you will then need to copy the content of each `rst1` (one per locus) into a file called `in.BV`. Please make sure that you copy the results blocks in the same order as the alignment blocks appear in the input sequence file (i.e., the `rst1` obtained when analysing the first locus should be the first results block in the `in.BV`, and so on).
+>  b) Once the temporary files are created (one per locus), variable `method` needs to be set to `method = 1`. The iteration algorithm enabled when selecting `method = 1` is much more efficient with large datasets than the algorithm enabled when setting `method = 0`, and thus it is expected to finish quicker ([more details in the section below]).<br>
+>  c) Once the control files are edited, you can submit a job array to a HPC to simultaneously run `CODEML` (if amino acid data) or `BASEML` (if nucleotide data) for each loci so that the branch lengths, gradient, and  Hessian are estimated simultaneously for each loci, thus saving much more time.<br>
+>  d) As aforementioned, you will then need to copy the content of each `rst1` (one per locus) into a file called `in.BV`. Please make sure that you copy the results blocks in the same order as the alignment blocks appear in the input sequence file (i.e., the `rst1` obtained when analysing the first locus should be the first results block in the `in.BV`, and so on).<br>
 > 
 > **[NOTE]**: by also running `CODEML` or `BASEML` separately, you can modify the individual `tmp#.ctl` files so that different loci are analysed under different substitution models. The results block for each locus (alignment block) will have the branch lengths, gradient, and Hessian estimated under the corresponding substitution models, which will then be used in the next step by `MCMCtree` (i.e., `usedata = 2 <path_to_inBV>`) to approximate the likelihood calculation.
 
@@ -1031,7 +1031,7 @@ This option is specified by the following line in the control file:
 TipDate = 1 100 * TipDate (1) & time unit
 ```
 
-The example data file is in the [`examples/TipDate.HIV2/`](https://github.com/abacus-gene/paml/tree/master/examples/TipDate.HIV2)`. When you run the default analysis, you will see the following printout on the monitor:
+The example data file is in the [`examples/TipDate.HIV2/`](https://github.com/abacus-gene/paml/tree/master/examples/TipDate.HIV2). When you run the default analysis, you will see the following printout on the monitor:
 
 ```text
 TipDate model
