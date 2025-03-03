@@ -731,14 +731,16 @@ Below, you can find the R code to generate two different plots in which paramete
   $f_{ST}(x;\xi,\omega,\alpha,\nu)=\frac{2}{\omega}t(z;\nu)T(\alpha z\sqrt{(\nu+1)/(\nu+z^{2})};\nu+1)$
   > Eq. (9)
 
-  <br>where $z=(x-\xi)/\omega$; $t$ and $T$ are the PDF and CDF of the standard *t* distribution, respectively, whcih are defined as follows:<br><br>
+  <br>where $z=(x-\xi)/\omega$; $t$ and $T$ are the PDF and CDF of the standard *t* distribution, respectively, which are defined as follows:<br><br>
 
   $t(z;v)=\frac{\Gamma(\frac{1}{2}(\nu+1))}{\sqrt{\pi\nu}\Gamma(\frac{1}{2}\nu)}[1+\frac{z^{2}}{\nu}]^{-(\nu+1)/2}$<br>
   $$T(z;\nu)=\begin{cases}
-\frac{1}{2}I_{\nu/(\nu+z^{2})}(\frac{1}{2}\nu,\frac{1}{2}), & \mathrm{if }z<0,\\
-1-T(-z;\nu), & \mathrm{if }z\geqslant0,
+\frac{1}{2}I_{\nu/(\nu+z^{2})}(\frac{1}{2}\nu,\frac{1}{2}), & \textrm{if }z<0,\\
+1-T(-z;\nu), & \textrm{if }z\geqslant0,
 \end{cases}$$
-  > Eqs. (10 and 11)
+  > Eqs. (10 and 11)<br>
+  >
+  > **NOTE**: Eq. (11) does not seem to be displayed properly when written in that specific location (i.e., within a bullet point and following specific indentation). Please check the fully rendered Eq. (11) after the R code snippet below.
 
   <br>where $\Gamma()$ is the Gamma function and<br><br>
 
@@ -779,6 +781,15 @@ Below, you can find the R code to generate two different plots in which paramete
   <img width="600" height="300" src="figs/SNvsST_densities.jpg">
   </p>
   
+> [!IMPORTANT]
+> Eq. (11) properly rendered:
+> ```math
+> T(z;\nu)=\begin{cases}
+>  \frac{1}{2}I_{\nu/(\nu+z^{2})}(\frac{1}{2}\nu,\frac{1}{2}), & \textrm{if }z<0,\\
+>  1-T(-z;\nu), & \textrm{if }z\geqslant0,
+> \end{cases}
+> ```
+
 > [!NOTE]
 > Below, you can find some notes about ST and SN distributions:
 >
