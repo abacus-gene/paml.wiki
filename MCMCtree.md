@@ -734,10 +734,10 @@ Below, you can find the R code to generate two different plots in which paramete
   <br>where $z=(x-\xi)/\omega$; $t$ and $T$ are the PDF and CDF of the standard *t* distribution, respectively, whcih are defined as follows:<br><br>
 
   $t(z;v)=\frac{\Gamma(\frac{1}{2}(\nu+1))}{\sqrt{\pi\nu}\Gamma(\frac{1}{2}\nu)}[1+\frac{z^{2}}{\nu}]^{-(\nu+1)/2}$<br>
-  $T(z;\nu)=\begin{cases}
-\frac{1}{2}I_{\nu/(\nu+z^{2})}(\frac{1}{2}\nu,\frac{1}{2}), & \mathrm{if}z<0,\\
-1-T(-z;\nu), & \mathrm{if}z\geqslant0,
-\end{cases}$
+  $$T(z;\nu)=\begin{cases}
+\frac{1}{2}I_{\nu/(\nu+z^{2})}(\frac{1}{2}\nu,\frac{1}{2}), & \mathrm{if }z<0,\\
+1-T(-z;\nu), & \mathrm{if }z\geqslant0,
+\end{cases}$$
   > Eqs. (10 and 11)
 
   <br>where $\Gamma()$ is the Gamma function and<br><br>
