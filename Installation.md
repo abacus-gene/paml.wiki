@@ -2,7 +2,9 @@
 
 ## `PAML` for Linux
 
-1. Clone the [`PAML` GitHub repository here](https://github.com/abacus-gene/paml) to download the latest version.
+The easiest way to run `PAML` programs is by using [the pre-compiled binaries of the latest `PAML` release](https://github.com/abacus-gene/paml/releases). Nevertheless, if you need to compile the source code, please follow the instructions below:
+
+1. Clone the [`PAML` GitHub repository here](https://github.com/abacus-gene/paml) to download the latest version (i.e., `git clone https://github.com/abacus-gene/paml.git`). If you are not cloning the repository from the terminal, you can also navigate to the  [`PAML` GitHub repository](https://github.com/abacus-gene/paml), press the green button `<> Code`, and choose where you want to save the compressed file (you will need to decompress it before moving to the next steps!).
 2. Now, follow the commands below:
 
     ```sh
@@ -62,38 +64,33 @@ Now, you can either export the path to this `bin` directory or include the execu
 
 ## `PAML` for Mac OS X
 
-* **Mac OS X with M1/M2/M3 chips**: if you have one of the new macOS, you may be experiencing some issues (e.g., segmentation fault, trace trap) when running [either the pre-compiled binaries from the latest release or your own compiled binaries using the corresponding source code](https://github.com/abacus-gene/paml/releases/tag/4.10.7). Linux/Windows binaries seem to automatically initialise to 0 some values that are related to memory access. Nevertheless, arm64-based devices seem to initialise those values differently (or they are stricter) as they have risc processors. This issue is related to the use of `strcpy(t,s);`, which copies source string `s` to target string `t`, when `s` and `t` are the same string at the same address. The source code in the `dev` branch has been fixed to account for this issue, but not yet been merged as of 2024/08/23. If you have one of the latest macOS and experience this issue, please do the following:
+The easiest way to run `PAML` programs is by using [the pre-compiled binaries of the latest `PAML` release](https://github.com/abacus-gene/paml/releases). Nevertheless, if you need to compile the source code, please follow the instructions below:
 
-  1. Go to the [`dev` branch in the PAML GitHub repository](https://github.com/abacus-gene/paml/tree/dev).
-  2. Then, please press the green button `<> Code`, which will download the source code in the `dev` branch. At the end of the download, you should see a zip file called `paml-dev.zip` saved in the directory you specified.
-  3. Now, decompress the file and follow the same instructions given in the installation procedures for Linux:
+1. Clone the [`PAML` GitHub repository here](https://github.com/abacus-gene/paml) to download the latest version (i.e., `git clone https://github.com/abacus-gene/paml.git`). If you are not cloning the repository from the terminal, you can also navigate to the  [`PAML` GitHub repository](https://github.com/abacus-gene/paml), press the green button `<> Code`, and choose where you want to save the compressed file (you will need to decompress it before moving to the next steps!).
+2. Now, follow the commands below:
 
-  ```sh
-      # Move to the cloned repository.
-      cd paml-dev
-      # If there are executable files for Windows, you may remove them.
-      rm bin/*.exe
-      # Move to the `src` directory to compile the software.
-      cd src
-      make -f Makefile
-      # List all the compiled programs that are part of PAML and
-      # remove unnecessary files.
-      ls -lF
-      rm *.o
-      # Create a `bin` directory, which you can then export to your PATH.
-      mkdir ../bin
-      # Move the compiled programs to `bin`.
-      mv baseml basemlg chi2 codeml evolver infinitesites mcmctree pamp yn00 ../bin
-      # Test that you can run some PAML programs such as BASEML, CODEML, or evolver.
-      bin/baseml
-      bin/codeml
-      bin/evolver
-      ```
-
-> [!NOTE]
->If you want to clone the repository from the terminal, make sure that you use `git checkout` to change branches!
-
-* **Mac OSX prior to M1/M2/M3 chips**: if you have an older macOS prior to M1/M2/M3 chips, you should not experience segmentation fault issues when running [either the pre-compiled binaries from the latest release or your own compiled binaries using the corresponding source code](https://github.com/abacus-gene/paml/releases/tag/4.10.7). Nevertheless, if you have any problems, please follow the instructions given above for Mac OS X with M1/M2/M3 (i.e., compile the source code from the `dev` branch).
+    ```sh
+    # Move to the cloned repository. Make sure you have cloned it in the correct
+    # location of your local disk.
+    cd paml
+    # If there are executable files for Windows, you may remove them.
+    rm bin/*.exe
+    # Move to the `src` directory to compile the software.
+    cd src
+    make -f Makefile
+    # List all the compiled programs that are part of PAML and
+    # remove unnecessary files.
+    ls -lF
+    rm *.o
+    # Create a `bin` directory, which you can then export to your PATH.
+    mkdir ../bin
+    # Move the compiled programs to `bin`.
+    mv baseml basemlg chi2 codeml evolver infinitesites mcmctree pamp yn00 ../bin
+    # Test that you can run some PAML programs such as BASEML, CODEML, or evolver.
+    bin/baseml
+    bin/codeml
+    bin/evolver
+    ```
 
 ### Exporting paths (Mac OS X)
 
