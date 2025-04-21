@@ -1,6 +1,8 @@
 # `PAML` Wiki
 
-<img src="figs/PAML_logo_grey.svg" style="padding-right:30px;float:left;width:110px;height:110px;">
+<p align="left">
+<img width="100" height="100" src="figs/PAML_logo_grey.svg">
+</p>
 
 **PAML** (for **Phylogenetic Analysis by Maximum Likelihood**) is a package of programs for phylogenetic analyses of DNA or protein sequences using maximum likelihood. It is maintained by [**Ziheng Yang**](http://abacus.gene.ucl.ac.uk/) and distributed under the GNU GPL v3.
 
