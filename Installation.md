@@ -151,14 +151,14 @@ If you export the PATH to the directory `bin`, you will be able to run the progr
 
 The instructions below explain how to download older versions of `PAML` compatible with Mac OS X (G5 compiler) and Windows 9x/NT/2000/XP/Vista 7.
 
-We have decided to keep this section in case users need to follow the installation steps for the OSs detailed above. Nevertheless, we discourage the installation of older versions as they are out of date. Users may follow the step-by-step installation/compilation guidelines below, but always using the [latest version of the `PAML` software available here](https://github.com/abacus-gene/paml).
+We have decided to keep this section in case users need to follow the installation steps for the OSs detailed above. Nevertheless, we discourage the installation of older versions as they are out of date. Users may follow the step-by-step installation/compilation guidelines below, but always using the [latest version of the `PAML` software](https://github.com/abacus-gene/paml/releases/).
 
 ### Old `PAML` versions for Mac OS X
 
 > [!IMPORTANT]
-> Please note that you should always download the latest `PAML` version from the [`PAML` GitHub repository](https://github.com/abacus-gene/paml). The notes below are for an earlier version, `PAML` v4.8a.
+> Please note that you should always download the latest `PAML` version from the [`PAML` GitHub repository](https://github.com/abacus-gene/paml/releases/). The notes below are for earlier `PAML` versions tested when installing `PAML` v4.8a with old versions of Mac OS X. The notes below should be followed when trying to install earlier `PAML` versions with old versions of Mac OS X, but please note they have been mainly tested when installing `PAML` v4.8. These legacy versions are provided without active support. [Bug reports and feature requests should be directed to the latest supported release](https://github.com/abacus-gene/paml/releases).
 
-A compiled version for Mac OS X of an older version of `PAML` can be downloaded from the following link: [`PAML` v4.8a](http://abacus.gene.ucl.ac.uk/software/paml4.8a.macosx.tgz). If you have the latest latest versions of Mac OS X, please follow the instructions above to install `PAML` v4.8a -- please note that it may not work due to software incompatibilities.
+Old versions for Mac OS X can be downloaded from the [release `releases-prior-to-v4.10`](https://github.com/abacus-gene/paml/releases/tag/releases-prior-to-v4.10). If you have one of the latest versions of Mac OS X, please follow the instructions above for software installation -- nevertheless, please note that it may not work due to software incompatibilities.
 
 > [!WARNING]
 > Please use the instructions below **only** if you are trying to install an **older version of PAML on older versions of Mac OS X**. Please note that we always recommend to use the latest stable version of `PAML`; these instructions are kept here for the record.
@@ -167,7 +167,7 @@ If you have a G5 or if you would like to **compile the programs in the `PAML` so
 
 *We assume that the Apple XCODE is now automatically installed on your macOS. Otherwise, you will have to download and install the macOS XCODE system, which includes the C compiler. Without a C compiler, you will get a "Command not found" error when you type `gcc` or `cc` at the command terminal.*
 
-1. Download the archive provided [in this link](http://abacus.gene.ucl.ac.uk/software/paml4.9j.tgz).
+1. Download the archive you want to install provided in the [`PAML` release `releases-prior-to-v4.10`](https://github.com/abacus-gene/paml/releases/tag/releases-prior-to-v4.10).
 2. Open a command terminal (`Applications > Utilities > Terminal`).
 3. Remove the `.exe` files from the `bin/` folder.
 4. Compile and run the programs from the terminal as follows:
@@ -202,14 +202,14 @@ You may want to `mv` the executables into the `bin/` folder on your accounts rat
 ### Old `PAML` versions for Windows 9x/NT/2000/XP/Vista 7
 
 > [!IMPORTANT]
-> Please note that you should always download the latest `PAML` version from the [`PAML` GitHub repository](https://github.com/abacus-gene/paml). The notes below are for an earlier version, `PAML` v4.9j. If you would like to use the latest stable version on Windows, you can either [download the pre-compiled binaries or the source code from the latest `PAML` release](https://github.com/abacus-gene/paml). If you want to install `PAML` from source code, please follow the details given above.
+> Please note that you should always download the latest `PAML` version from the [`PAML` GitHub repository](https://github.com/abacus-gene/paml/releases). The notes below are for an earlier version, `PAML` v4.9j. The notes below should be followed when trying to install earlier `PAML` versions with old versions of Windows, but please note they have been mainly tested when installing `PAML` v4.9j. These legacy versions are provided without active support. [Bug reports and feature requests should be directed to the latest supported release](https://github.com/abacus-gene/paml/releases).
 
-To download the executable files for an earlier version of PAML, `PAML` v4.9j, please [download the compressed file following this link](http://abacus.gene.ucl.ac.uk/software/paml4.9j.tgz). If you have the latest latest Linux distros or Windows 10 or later, please follow the instructions above for each corresponding operating system to install `PAML` v4.9j -- please note that it may not work due to software incompatibilities.
+Old versions for Windows can be downloaded from the [release `releases-prior-to-v4.10`](https://github.com/abacus-gene/paml/releases/tag/releases-prior-to-v4.10). If you have Windows 10 or later, please follow the instructions above for software installation -- nevertheless, please note that it may not work due to software incompatibilities.
 
 > [!WARNING]
 > Please use the instructions below **only** if you are trying to install an **older version of PAML on Windows 9x/NT/2000/XP/Vista 7**. Please note that we always recommend to use the latest stable version of `PAML`; these instructions are kept here for the record.
 
-1. Download and save the archive `paml4.9j.tgz` on your local disk. Make sure the extension of the file (`tgz`) did not change with the download.
+1. Download the archive you want to install provided in the [`PAML` release `releases-prior-to-v4.10`](https://github.com/abacus-gene/paml/releases/tag/releases-prior-to-v4.10). The instructions below use `paml4.9j.tgz` as an example, but you can simply replace `paml4.9j.tgz` and other relevant file names with the name of the version you want to download.
 2. Unpack the archive into a folder (e.g., with Winzip or 7-zip). Remember the name of the folder.
 3. The Windows executables are in `paml4.9j/bin/` (you may see `\` instead of `/` to separate the directories, i.e., `paml4.9j\bin\`). You may want to create a folder for local programs and move the `PAML` executables there. Below, you can find some notes for doing that:
    * Set up a folder of local programs and change the search path. You need to do this for your user account only once. Suppose your user folder is `C:\Users\Ziheng` (please, replace this path with your own path, which will contain your username and your folders names). On Vista or Windows 7, this tends to be the default user folder. On Windows XP, you may see something like `C:\Documents` and `Settings\Ziheng` (again, this is an example, you may see your username instead).
@@ -241,12 +241,10 @@ A graphical user interface called `PAML-X` was written by Bo Xu of Institute of 
 
 If, despite the warning above, you still want to try `PAML-X`, please download and install `PAML` (see above) and also `PAML-X` (links below). When using **pamlX1.3.1** (GUI), you will need to use `PAML` V4.9 or later. When you run `PAML-X` for the first time, you need to specify the `PAML` folder name.
 
-* [Source code for `PAML-X`](http://abacus.gene.ucl.ac.uk/software/pamlX1.3.1-src.tgz).
-* [Windows executable for `PAML-X`](http://abacus.gene.ucl.ac.uk/software/pamlX1.3.1-win32.tgz).
-* [Mac OS X / Linux executable for `PAML-X`](http://abacus.gene.ucl.ac.uk/software/pamlX1.3.1-osx-x86_64.dmg).
+* [Source code for `PAML-X`](https://github.com/abacus-gene/paml/releases/download/releases-prior-to-v4.10/pamlX1.3.1-src.tgz).
 
 > [!NOTE]
-> While the Windows executable seems to work fine for Windows users, some Linux/UNIX users may experience issues when compiling the GUI due to incompatibilities with the Qt package. If you are one of these users, you may want to try the following:
+> Some Linux/UNIX users may experience issues when compiling the GUI due to incompatibilities with the Qt package. If you are one of these users, you may want to try the following:
 
 * In the latest Linux versions, you should be able to have different versions of Qt packages. `PAML-X` requires Qt4, and so please install this version either via Synaptic or by typing the following command:
 
