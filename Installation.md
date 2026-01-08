@@ -239,9 +239,7 @@ A graphical user interface called `PAML-X` was written by Bo Xu of Institute of 
 > [!WARNING]
 > **Please note that `PAML-X` is no longer maintained, so please use it at your own risk!**
 
-If, despite the warning above, you still want to try `PAML-X`, please download and install `PAML` (see above) and also `PAML-X` (links below). When using **pamlX1.3.1** (GUI), you will need to use `PAML` V4.9 or later. When you run `PAML-X` for the first time, you need to specify the `PAML` folder name.
-
-* [Source code for `PAML-X`](https://github.com/abacus-gene/paml/releases/download/releases-prior-to-v4.10/pamlX1.3.1-src.tgz).
+If, despite the warning above, you still want to try `PAML-X`, please download and install `PAML` (see above) and also `PAML-X` (links below). When using **pamlX1.3.1** (GUI), you will need to use `PAML` V4.9 or later. When you run `PAML-X` for the first time, you need to specify the `PAML` folder name. Please use [this link to download the source code for `PAML-X`](https://github.com/abacus-gene/paml/releases/download/releases-prior-to-v4.10/pamlX1.3.1-src.tgz).
 
 > [!NOTE]
 > Some Linux/UNIX users may experience issues when compiling the GUI due to incompatibilities with the Qt package. If you are one of these users, you may want to try the following:
